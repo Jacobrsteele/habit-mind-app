@@ -1,0 +1,5 @@
+{
+  "name": "HabitMind",
+  "description": "A smart habit tracking application powered by Gemini AI. It helps you build routines with intelligent suggestions, tracks your progress with beautiful visualizations, and provides personalized motivation.",
+  "requestFramePermissions": []
+}
